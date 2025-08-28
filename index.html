@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotional Expression Through Arts - Journey of Creative Healing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-coral: #FF6B6B;
+            --deep-ocean: #4ECDC4;
+            --soft-lavender: #A8DADC;
+            --warm-sand: #F1FAEE;
+            --midnight-blue: #1D3557;
+            --sunset-orange: #FF9F1C;
+            --calm-sage: #95E1D3;
+            --pearl: #F8FFFE;
+            --golden-zest: #FFD23F;
+            --creative-purple: #8B5CF6;
+            --gradient-emotion: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-ocean: linear-gradient(135deg, #4ECDC4 0%, #44A3AA 100%);
+            --gradient-sunset: linear-gradient(135deg, #FF6B6B 0%, #FF9F1C 100%);
+            --gradient-creative: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+            --gradient-zest: linear-gradient(135deg, #FFD23F 0%, #FF6B6B 100%);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea15 0%, #4ECDC415 100%);
+            min-height: 100vh;
+            color: var(--midnight-blue);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating creative elements */
+        .bg-bubble {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.25;
+            animation: floatBubble 30s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        .bg-bubble1 {
+            width: 350px;
+            height: 350px;
+            background: var(--creative-purple);
+            top: -100px;
+            left: 10%;
+        }
+
+        .bg-bubble2 {
+            width: 400px;
+            height: 400px;
+            background: var(--golden-zest);
+            bottom: -150px;
+            right: -100px;
+            animation-delay: -10s;
+        }
+
+        .bg-bubble3 {
+            width: 300px;
+            height: 300px;
+            background: var(--deep-ocean);
+            top: 40%;
+            left: -100px;
+            animation-delay: -20s;
+        }
+
+        @keyframes floatBubble {
+            0%, 100% { 
+                transform: translate(0, 0) scale(1) rotate(0deg); 
+            }
+            25% { 
+                transform: translate(40px, -50px) scale(1.1) rotate(90deg); 
+            }
+            50% { 
+                transform: translate(-30px, 40px) scale(0.95) rotate(180deg); 
+            }
+            75% { 
+                transform: translate(20px, 20px) scale(1.05) rotate(270deg); 
+            }
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from { 
+                opacity: 0; 
+                transform: translateY(-30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: var(--gradient-creative);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            color: var(--midnight-blue);
+            font-size: 1.2rem;
+            font-weight: 400;
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        .quote {
+            font-style: italic;
+            color: var(--creative-purple);
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        /* Process Card - Psychoeducation */
+        .process-card {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border-top: 5px solid;
+            border-image: var(--gradient-zest) 1;
+        }
+
+        .process-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .process-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-zest);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .process-principles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .principle {
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(255, 210, 63, 0.1) 0%, rgba(255, 107, 107, 0.1) 100%);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .principle:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .principle h4 {
+            color: var(--creative-purple);
+            margin-bottom: 0.5rem;
+        }
+
+        .principle p {
+            color: var(--midnight-blue);
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Emotion Wheel Section */
+        .emotion-section {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        .emotion-wheel-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3rem auto;
+            min-height: 500px;
+            position: relative;
+            max-width: 600px;
+        }
+
+        .emotion-center {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            z-index: 10;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .emotion-center:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .emotion-petal {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            color: white;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            flex-direction: column;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .emotion-petal:hover {
+            z-index: 5;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+        }
+
+        .emotion-petal.selected {
+            z-index: 6;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* Position each emotion in a circle */
+        .emotion-petal:nth-child(2) { /* Joy */
+            transform: translate(-50%, -50%) translateY(-180px);
+        }
+        .emotion-petal:nth-child(3) { /* Sadness */
+            transform: translate(-50%, -50%) rotate(45deg) translateY(-180px) rotate(-45deg);
+        }
+        .emotion-petal:nth-child(4) { /* Anger */
+            transform: translate(-50%, -50%) translateX(180px);
+        }
+        .emotion-petal:nth-child(5) { /* Fear */
+            transform: translate(-50%, -50%) rotate(135deg) translateY(-180px) rotate(-135deg);
+        }
+        .emotion-petal:nth-child(6) { /* Surprise */
+            transform: translate(-50%, -50%) translateY(180px);
+        }
+        .emotion-petal:nth-child(7) { /* Disgust */
+            transform: translate(-50%, -50%) rotate(225deg) translateY(-180px) rotate(-225deg);
+        }
+        .emotion-petal:nth-child(8) { /* Trust */
+            transform: translate(-50%, -50%) translateX(-180px);
+        }
+        .emotion-petal:nth-child(9) { /* Hope/Anticipation */
+            transform: translate(-50%, -50%) rotate(315deg) translateY(-180px) rotate(-315deg);
+        }
+
+        .emotion-petal:hover:nth-child(2) {
+            transform: translate(-50%, -50%) translateY(-180px) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(3) {
+            transform: translate(-50%, -50%) rotate(45deg) translateY(-180px) rotate(-45deg) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(4) {
+            transform: translate(-50%, -50%) translateX(180px) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(5) {
+            transform: translate(-50%, -50%) rotate(135deg) translateY(-180px) rotate(-135deg) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(6) {
+            transform: translate(-50%, -50%) translateY(180px) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(7) {
+            transform: translate(-50%, -50%) rotate(225deg) translateY(-180px) rotate(-225deg) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(8) {
+            transform: translate(-50%, -50%) translateX(-180px) scale(1.15);
+        }
+        .emotion-petal:hover:nth-child(9) {
+            transform: translate(-50%, -50%) rotate(315deg) translateY(-180px) rotate(-315deg) scale(1.15);
+        }
+
+        .emotion-petal.selected:nth-child(2) {
+            transform: translate(-50%, -50%) translateY(-180px) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(3) {
+            transform: translate(-50%, -50%) rotate(45deg) translateY(-180px) rotate(-45deg) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(4) {
+            transform: translate(-50%, -50%) translateX(180px) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(5) {
+            transform: translate(-50%, -50%) rotate(135deg) translateY(-180px) rotate(-135deg) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(6) {
+            transform: translate(-50%, -50%) translateY(180px) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(7) {
+            transform: translate(-50%, -50%) rotate(225deg) translateY(-180px) rotate(-225deg) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(8) {
+            transform: translate(-50%, -50%) translateX(-180px) scale(1.2);
+        }
+        .emotion-petal.selected:nth-child(9) {
+            transform: translate(-50%, -50%) rotate(315deg) translateY(-180px) rotate(-315deg) scale(1.2);
+        }
+
+        /* Emotion Colors */
+        .emotion-joy { background: linear-gradient(135deg, #FFD93D 0%, #FCB045 100%); }
+        .emotion-sadness { background: linear-gradient(135deg, #6C7A89 0%, #4B5F7B 100%); }
+        .emotion-anger { background: linear-gradient(135deg, #FF6B6B 0%, #EE5253 100%); }
+        .emotion-fear { background: linear-gradient(135deg, #9B59B6 0%, #8E44AD 100%); }
+        .emotion-surprise { background: linear-gradient(135deg, #00D2D3 0%, #01A3A4 100%); }
+        .emotion-disgust { background: linear-gradient(135deg, #95A99C 0%, #7D8C83 100%); }
+        .emotion-trust { background: linear-gradient(135deg, #6BCB77 0%, #4CAF50 100%); }
+        .emotion-anticipation { background: linear-gradient(135deg, #FF9FF3 0%, #FF6FDB 100%); }
+
+        /* Selected Emotion Display */
+        .emotion-display {
+            background: linear-gradient(135deg, var(--warm-sand) 0%, white 100%);
+            padding: 2rem;
+            border-radius: 16px;
+            margin-top: 2rem;
+            display: none;
+        }
+
+        .emotion-display.active {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        /* Creative Stations Grid */
+        .stations-section {
+            margin-top: 3rem;
+        }
+
+        .stations-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .stations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .station-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .station-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .station-visual::before { background: var(--gradient-sunset); }
+        .station-drama::before { background: var(--gradient-creative); }
+        .station-writing::before { background: var(--gradient-ocean); }
+        .station-movement::before { background: var(--gradient-zest); }
+        .station-music::before { background: var(--gradient-emotion); }
+        .station-open::before { background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 50%, #8B5CF6 100%); }
+
+        .station-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .station-card:hover::before {
+            opacity: 1;
+        }
+
+        .station-card.selected {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .station-card.selected::before {
+            opacity: 1;
+            height: 6px;
+        }
+
+        .station-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            border-radius: 15px;
+        }
+
+        .station-visual .station-icon { background: linear-gradient(135deg, rgba(255, 107, 107, 0.2) 0%, rgba(255, 159, 28, 0.2) 100%); }
+        .station-drama .station-icon { background: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(236, 72, 153, 0.2) 100%); }
+        .station-writing .station-icon { background: linear-gradient(135deg, rgba(78, 205, 196, 0.2) 0%, rgba(68, 163, 170, 0.2) 100%); }
+        .station-movement .station-icon { background: linear-gradient(135deg, rgba(255, 210, 63, 0.2) 0%, rgba(255, 107, 107, 0.2) 100%); }
+        .station-music .station-icon { background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%); }
+        .station-open .station-icon { background: linear-gradient(135deg, rgba(149, 225, 211, 0.2) 0%, rgba(168, 218, 220, 0.2) 100%); }
+
+        .station-title {
+            font-size: 1.3rem;
+            color: var(--midnight-blue);
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .station-subtitle {
+            color: var(--creative-purple);
+            text-align: center;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .station-description {
+            color: var(--midnight-blue);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        /* Station Activities */
+        .station-activities {
+            display: none;
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        .station-activities.active {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .activity-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .activity-prompts {
+            display: grid;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .prompt-card {
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(78, 205, 196, 0.05) 0%, rgba(168, 218, 220, 0.05) 100%);
+            border-radius: 12px;
+            border-left: 4px solid var(--deep-ocean);
+        }
+
+        .prompt-card h4 {
+            color: var(--deep-ocean);
+            margin-bottom: 0.5rem;
+        }
+
+        .prompt-card p {
+            color: var(--midnight-blue);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .prompt-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .prompt-list li {
+            padding: 0.5rem 0;
+            color: var(--midnight-blue);
+            opacity: 0.9;
+        }
+
+        .prompt-list li:before {
+            content: "→ ";
+            color: var(--creative-purple);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        /* Creative Space */
+        .creative-space {
+            background: linear-gradient(135deg, var(--warm-sand) 0%, white 100%);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .creative-space h4 {
+            color: var(--midnight-blue);
+            margin-bottom: 1rem;
+        }
+
+        .creative-textarea {
+            width: 100%;
+            min-height: 200px;
+            padding: 1.5rem;
+            border: 2px solid rgba(78, 205, 196, 0.3);
+            border-radius: 12px;
+            font-size: 1rem;
+            font-family: inherit;
+            resize: vertical;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .creative-textarea:focus {
+            outline: none;
+            border-color: var(--deep-ocean);
+            box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.15);
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 0.9rem 2.2rem;
+            background: var(--gradient-creative);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+            margin: 0.5rem;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--creative-purple);
+            border: 2px solid var(--creative-purple);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(139, 92, 246, 0.1);
+        }
+
+        /* Reflection Section */
+        .reflection-section {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            margin-top: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            display: none;
+        }
+
+        .reflection-section.active {
+            display: block;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .container { padding: 1rem; }
+            .stations-grid { 
+                grid-template-columns: 1fr; 
+            }
+            .process-principles {
+                grid-template-columns: 1fr;
+            }
+            .emotion-wheel-container {
+                min-height: 400px;
+                max-width: 100%;
+            }
+            .emotion-petal {
+                width: 90px;
+                height: 90px;
+                font-size: 0.85rem;
+            }
+            .emotion-center {
+                width: 90px;
+                height: 90px;
+            }
+            /* Adjust positions for mobile */
+            .emotion-petal:nth-child(2) {
+                transform: translate(-50%, -50%) translateY(-140px);
+            }
+            .emotion-petal:nth-child(3) {
+                transform: translate(-50%, -50%) rotate(45deg) translateY(-140px) rotate(-45deg);
+            }
+            .emotion-petal:nth-child(4) {
+                transform: translate(-50%, -50%) translateX(140px);
+            }
+            .emotion-petal:nth-child(5) {
+                transform: translate(-50%, -50%) rotate(135deg) translateY(-140px) rotate(-135deg);
+            }
+            .emotion-petal:nth-child(6) {
+                transform: translate(-50%, -50%) translateY(140px);
+            }
+            .emotion-petal:nth-child(7) {
+                transform: translate(-50%, -50%) rotate(225deg) translateY(-140px) rotate(-225deg);
+            }
+            .emotion-petal:nth-child(8) {
+                transform: translate(-50%, -50%) translateX(-140px);
+            }
+            .emotion-petal:nth-child(9) {
+                transform: translate(-50%, -50%) rotate(315deg) translateY(-140px) rotate(-315deg);
+            }
+        }
+
+        /* Parts Work Integration */
+        .parts-container {
+            background: linear-gradient(135deg, rgba(255, 210, 63, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .parts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .part-card {
+            padding: 1.2rem;
+            background: white;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .part-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .part-card.selected {
+            background: var(--gradient-creative);
+            color: white;
+        }
+
+        /* Animation Classes */
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="bg-bubble bg-bubble1"></div>
+    <div class="bg-bubble bg-bubble2"></div>
+    <div class="bg-bubble bg-bubble3"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Creative Expression Journey</h1>
+            <p class="subtitle">Transform Emotions Through Expressive Arts</p>
+            <div class="quote">
+                "There is a kind of madness that the Muses bring... which takes a tender and virgin soul and awakens it to a Bacchic frenzy of expression" - Plato
+            </div>
+        </div>
+
+        <!-- Process Not Perfection - Psychoeducation -->
+        <div class="process-card">
+            <div class="process-header">
+                <div class="process-icon">🌱</div>
+                <div>
+                    <h2 style="margin: 0;">Process Not Perfection</h2>
+                    <p style="opacity: 0.8; margin-top: 0.25rem;">The healing is in the creating, not the creation</p>
+                </div>
+            </div>
+
+            <div class="process-principles">
+                <div class="principle">
+                    <h4>🎨 Release the Inner Critic</h4>
+                    <p>Your art doesn't need to be "good" - it needs to be honest. Let go of judgment and allow your authentic expression to emerge.</p>
+                </div>
+                <div class="principle">
+                    <h4>🌊 Trust the Process</h4>
+                    <p>Follow your impulses. The unfinished, messy, and spontaneous often hold the most truth and healing.</p>
+                </div>
+                <div class="principle">
+                    <h4>🧩 Welcome All Parts</h4>
+                    <p>Every part of you has something to express - the scared child, the fierce protector, the wise elder. All are welcome here.</p>
+                </div>
+                <div class="principle">
+                    <h4>✨ Embrace "Mistakes"</h4>
+                    <p>What seems like a mistake might be your unconscious guiding you. Stay curious about unexpected turns in your creation.</p>
+                </div>
+            </div>
+
+            <!-- Parts Work Integration -->
+            <div class="parts-container">
+                <h3 style="color: var(--midnight-blue); margin-bottom: 0.5rem;">Which Part Wants to Create Today?</h3>
+                <p style="opacity: 0.8; margin-bottom: 1rem;">Click to explore different aspects of yourself</p>
+                <div class="parts-grid">
+                    <div class="part-card" onclick="selectPart(this, 'child')">
+                        <span style="font-size: 1.5rem;">🧸</span>
+                        <p style="margin: 0.5rem 0 0;">Inner Child</p>
+                    </div>
+                    <div class="part-card" onclick="selectPart(this, 'protector')">
+                        <span style="font-size: 1.5rem;">🛡️</span>
+                        <p style="margin: 0.5rem 0 0;">Protector</p>
+                    </div>
+                    <div class="part-card" onclick="selectPart(this, 'critic')">
+                        <span style="font-size: 1.5rem;">🎭</span>
+                        <p style="margin: 0.5rem 0 0;">Inner Critic</p>
+                    </div>
+                    <div class="part-card" onclick="selectPart(this, 'creator')">
+                        <span style="font-size: 1.5rem;">✨</span>
+                        <p style="margin: 0.5rem 0 0;">Creative Self</p>
+                    </div>
+                    <div class="part-card" onclick="selectPart(this, 'wise')">
+                        <span style="font-size: 1.5rem;">🦉</span>
+                        <p style="margin: 0.5rem 0 0;">Wise One</p>
+                    </div>
+                    <div class="part-card" onclick="selectPart(this, 'wild')">
+                        <span style="font-size: 1.5rem;">🦋</span>
+                        <p style="margin: 0.5rem 0 0;">Wild & Free</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Emotion Wheel Section -->
+        <div class="emotion-section">
+            <h2 style="text-align: center; margin-bottom: 1rem;">Feel Into Your Emotional Landscape</h2>
+            <p style="text-align: center; opacity: 0.8; margin-bottom: 2rem;">
+                Select an emotion to explore, then choose an art form to express it
+            </p>
+
+            <div class="emotion-wheel-container">
+                <!-- Center -->
+                <div class="emotion-center" onclick="centerClick()">
+                    <span style="font-size: 2rem;">🎨</span>
+                    <span style="font-size: 0.9rem; margin-top: 0.25rem;">Feel</span>
+                </div>
+
+                <!-- Emotion Petals (arranged in circle via CSS) -->
+                <div class="emotion-petal emotion-joy" onclick="selectEmotion('joy')">
+                    <span style="font-size: 1.5rem;">☀️</span>
+                    <span>Joy</span>
+                </div>
+                <div class="emotion-petal emotion-sadness" onclick="selectEmotion('sadness')">
+                    <span style="font-size: 1.5rem;">💧</span>
+                    <span>Sadness</span>
+                </div>
+                <div class="emotion-petal emotion-anger" onclick="selectEmotion('anger')">
+                    <span style="font-size: 1.5rem;">🔥</span>
+                    <span>Anger</span>
+                </div>
+                <div class="emotion-petal emotion-fear" onclick="selectEmotion('fear')">
+                    <span style="font-size: 1.5rem;">🌪️</span>
+                    <span>Fear</span>
+                </div>
+                <div class="emotion-petal emotion-surprise" onclick="selectEmotion('surprise')">
+                    <span style="font-size: 1.5rem;">⚡</span>
+                    <span>Surprise</span>
+                </div>
+                <div class="emotion-petal emotion-disgust" onclick="selectEmotion('disgust')">
+                    <span style="font-size: 1.5rem;">🍃</span>
+                    <span>Disgust</span>
+                </div>
+                <div class="emotion-petal emotion-trust" onclick="selectEmotion('trust')">
+                    <span style="font-size: 1.5rem;">💚</span>
+                    <span>Trust</span>
+                </div>
+                <div class="emotion-petal emotion-anticipation" onclick="selectEmotion('anticipation')">
+                    <span style="font-size: 1.5rem;">✨</span>
+                    <span>Hope</span>
+                </div>
+            </div>
+
+            <div id="emotionDisplay" class="emotion-display">
+                <!-- Emotion details will appear here -->
+            </div>
+        </div>
+
+        <!-- Creative Stations -->
+        <div class="stations-section">
+            <div class="stations-header">
+                <h2>Choose Your Creative Expression</h2>
+                <p style="opacity: 0.8; margin-top: 0.5rem;">Each station offers a unique pathway to explore and transform your emotions</p>
+            </div>
+
+            <div class="stations-grid">
+                <!-- Visual Arts Station -->
+                <div class="station-card station-visual" onclick="selectStation('visual')">
+                    <div class="station-icon">🎨</div>
+                    <h3 class="station-title">Visual Arts</h3>
+                    <p class="station-subtitle">Paint • Draw • Collage • Sculpt</p>
+                    <p class="station-description">
+                        Let colors, shapes, and textures speak what words cannot. Your hands know truths your mind has forgotten.
+                    </p>
+                </div>
+
+                <!-- Drama Station -->
+                <div class="station-card station-drama" onclick="selectStation('drama')">
+                    <div class="station-icon">🎭</div>
+                    <h3 class="station-title">Drama & Embodiment</h3>
+                    <p class="station-subtitle">Role Play • Dialogue • Scene Work</p>
+                    <p class="station-description">
+                        Step into different perspectives. Give voice to your parts. Act out the conversations that live inside you.
+                    </p>
+                </div>
+
+                <!-- Writing Station -->
+                <div class="station-card station-writing" onclick="selectStation('writing')">
+                    <div class="station-icon">✍️</div>
+                    <h3 class="station-title">Creative Writing</h3>
+                    <p class="station-subtitle">Poetry • Fiction • Nonfiction • Letters</p>
+                    <p class="station-description">
+                        Words as containers for the unspeakable. Write to discover, not to perform. Let the pen surprise you.
+                    </p>
+                </div>
+
+                <!-- Movement Station -->
+                <div class="station-card station-movement" onclick="selectStation('movement')">
+                    <div class="station-icon">💃</div>
+                    <h3 class="station-title">Dance & Movement</h3>
+                    <p class="station-subtitle">Free Movement • Gesture • Stillness</p>
+                    <p class="station-description">
+                        Your body holds stories. Let movement unlock what's been frozen. Dance the feelings that have no names.
+                    </p>
+                </div>
+
+                <!-- Music Station -->
+                <div class="station-card station-music" onclick="selectStation('music')">
+                    <div class="station-icon">🎵</div>
+                    <h3 class="station-title">Music & Sound</h3>
+                    <p class="station-subtitle">Voice • Rhythm • Playlist • Instruments</p>
+                    <p class="station-description">
+                        Create soundscapes for your soul. Whether through voice, rhythm, or curated playlists, let sound carry you home.
+                    </p>
+                </div>
+
+                <!-- Open Studio -->
+                <div class="station-card station-open" onclick="selectStation('open')">
+                    <div class="station-icon">✨</div>
+                    <h3 class="station-title">Open Intuitive Studio</h3>
+                    <p class="station-subtitle">Follow Your Creative Spirit</p>
+                    <p class="station-description">
+                        No rules, no structure. Mix mediums, follow impulses, trust your inner wisdom to guide the way.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Station Activities (Hidden initially) -->
+            <div id="stationActivities" class="station-activities">
+                <!-- Activities will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Reflection Section -->
+        <div id="reflectionSection" class="reflection-section">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Integration & Reflection</h2>
+            
+            <div class="creative-space">
+                <h4>What emerged from your creative process?</h4>
+                <textarea class="creative-textarea" id="reflection" placeholder="Notice without judgment... What surprised you? What felt true? What wants more attention?"></textarea>
+                
+                <div style="text-align: center; margin-top: 2rem;">
+                    <button class="btn" onclick="saveReflection()">Save This Journey</button>
+                    <button class="btn btn-secondary" onclick="newJourney()">Begin New Journey</button>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(236, 72, 153, 0.1) 100%); border-radius: 12px;">
+                <p style="text-align: center; font-style: italic; color: var(--midnight-blue);">
+                    "In our creative expression, we meet ourselves with compassion. Every mark, movement, and word is a step toward wholeness."
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global variables
+        let selectedEmotion = '';
+        let selectedStation = '';
+        let selectedPart = '';
+
+        // Parts selection
+        function selectPart(element, part) {
+            document.querySelectorAll('.part-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            selectedPart = part;
+            
+            const partMessages = {
+                child: "Let your playful, curious inner child lead the way!",
+                protector: "Honor the part of you that keeps you safe.",
+                critic: "Even the critic has something important to express.",
+                creator: "Your creative self is ready to flow!",
+                wise: "The wise one within holds deep knowing.",
+                wild: "Let your untamed, authentic self emerge!"
+            };
+            
+            // You could display a message or adjust prompts based on the selected part
+            console.log(partMessages[part]);
+        }
+
+        // Center click - reset or provide guidance
+        function centerClick() {
+            const center = event.target.closest('.emotion-center');
+            center.classList.add('pulse');
+            setTimeout(() => center.classList.remove('pulse'), 2000);
+            
+            // Reset selections
+            document.querySelectorAll('.emotion-petal').forEach(petal => {
+                petal.classList.remove('selected');
+            });
+            document.getElementById('emotionDisplay').classList.remove('active');
+        }
+
+        // Emotion selection
+        function selectEmotion(emotion) {
+            selectedEmotion = emotion;
+            
+            // Update visual selection
+            document.querySelectorAll('.emotion-petal').forEach(petal => {
+                petal.classList.remove('selected');
+            });
+            event.target.closest('.emotion-petal').classList.add('selected');
+            
+            // Emotion information
+            const emotionInfo = {
+                joy: {
+                    title: "Joy - Creative Celebration",
+                    body: "Lightness, warmth, expansiveness, energy rising",
+                    creative: "Express through bright colors, upward movements, major keys, exclamation points!",
+                    prompt: "What wants to be celebrated? What makes you feel most alive?"
+                },
+                sadness: {
+                    title: "Sadness - Creative Release",
+                    body: "Heaviness, tears, slowing down, turning inward",
+                    creative: "Express through blues and grays, slow movements, minor keys, flowing lines",
+                    prompt: "What needs to be grieved? What longs to be held?"
+                },
+                anger: {
+                    title: "Anger - Creative Power",
+                    body: "Heat, tension, explosive energy, sharp focus",
+                    creative: "Express through bold reds, sharp angles, percussion, powerful words",
+                    prompt: "What boundary needs setting? What injustice needs naming?"
+                },
+                fear: {
+                    title: "Fear - Creative Protection",
+                    body: "Contraction, alertness, shallow breath, readiness",
+                    creative: "Express through shadows and light, trembling movements, whispers",
+                    prompt: "What needs protecting? What courage wants to emerge?"
+                },
+                surprise: {
+                    title: "Surprise - Creative Discovery",
+                    body: "Wide eyes, gasp, sudden shift, awakening",
+                    creative: "Express through unexpected combinations, sudden movements, exclamations",
+                    prompt: "What's newly possible? What assumptions can you release?"
+                },
+                disgust: {
+                    title: "Disgust - Creative Boundaries",
+                    body: "Pulling away, closing off, rejection, clarity",
+                    creative: "Express through pushing movements, dark colors, dissonance",
+                    prompt: "What doesn't belong? What values need honoring?"
+                },
+                trust: {
+                    title: "Trust - Creative Connection",
+                    body: "Softening, opening, grounding, settling",
+                    creative: "Express through earth tones, flowing movements, harmonies",
+                    prompt: "Where can you lean in? What foundation supports you?"
+                },
+                anticipation: {
+                    title: "Hope - Creative Vision",
+                    body: "Leaning forward, brightness, possibility, readiness",
+                    creative: "Express through ascending patterns, bright colors, future tense",
+                    prompt: "What's calling you forward? What seeds are ready to plant?"
+                }
+            };
+            
+            const info = emotionInfo[emotion];
+            const display = document.getElementById('emotionDisplay');
+            
+            display.innerHTML = `
+                <h3 style="color: var(--midnight-blue); margin-bottom: 1.5rem;">${info.title}</h3>
+                <div style="display: grid; gap: 1rem;">
+                    <div style="padding: 1rem; background: white; border-radius: 8px;">
+                        <strong>Body Sensations:</strong> ${info.body}
+                    </div>
+                    <div style="padding: 1rem; background: white; border-radius: 8px;">
+                        <strong>Creative Expression:</strong> ${info.creative}
+                    </div>
+                    <div style="padding: 1rem; background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(236, 72, 153, 0.1) 100%); border-radius: 8px;">
+                        <strong>Exploration:</strong> ${info.prompt}
+                    </div>
+                </div>
+            `;
+            
+            display.classList.add('active');
+        }
+
+        // Station selection
+        function selectStation(station) {
+            selectedStation = station;
+            
+            // Update visual selection
+            document.querySelectorAll('.station-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            event.target.closest('.station-card').classList.add('selected');
+            
+            // Station activities
+            const stationContent = {
+                visual: {
+                    title: "Visual Arts Studio",
+                    icon: "🎨",
+                    activities: [
+                        {
+                            title: "Emotion Color Map",
+                            description: "Create an abstract color field of your current emotional state",
+                            prompts: [
+                                "What color is this feeling?",
+                                "How does it move across the page?",
+                                "Where are the light and dark areas?",
+                                "What happens at the edges?"
+                            ]
+                        },
+                        {
+                            title: "Parts Portrait",
+                            description: "Draw or paint different parts of yourself in conversation",
+                            prompts: [
+                                "Give each part its own color palette",
+                                "Show their relationship through placement",
+                                "Include symbols for each part's role",
+                                "Let them overlap or stay separate as feels right"
+                            ]
+                        },
+                        {
+                            title: "Scribble Release",
+                            description: "Let your hand move without thinking - pure expression",
+                            prompts: [
+                                "Close your eyes and let your hand dance",
+                                "Make marks that match your breathing",
+                                "Scribble until something shifts",
+                                "Find an image in the chaos"
+                            ]
+                        }
+                    ]
+                },
+                drama: {
+                    title: "Drama & Embodiment Space",
+                    icon: "🎭",
+                    activities: [
+                        {
+                            title: "Dialogue with Emotion",
+                            description: "Have a conversation with your feeling as if it were a character",
+                            prompts: [
+                                "Hello [emotion], what do you need me to know?",
+                                "How long have you been here?",
+                                "What are you protecting me from?",
+                                "What would help you feel heard?"
+                            ]
+                        },
+                        {
+                            title: "Parts Meeting",
+                            description: "Act out a meeting between different parts of yourself",
+                            prompts: [
+                                "Set up chairs for each part",
+                                "Let each part introduce themselves",
+                                "What does each part need?",
+                                "Can they find common ground?"
+                            ]
+                        },
+                        {
+                            title: "Future Self Visit",
+                            description: "Your wise future self comes to visit current you",
+                            prompts: [
+                                "What does future you look like?",
+                                "What message do they bring?",
+                                "What do they remember about this moment?",
+                                "What comfort can they offer?"
+                            ]
+                        }
+                    ]
+                },
+                writing: {
+                    title: "Creative Writing Sanctuary",
+                    icon: "✍️",
+                    activities: [
+                        {
+                            title: "Letter to Your Emotion",
+                            description: "Write a letter directly to what you're feeling",
+                            prompts: [
+                                "Dear [Emotion], I want you to know...",
+                                "I've been avoiding telling you...",
+                                "Thank you for...",
+                                "I'm ready to..."
+                            ]
+                        },
+                        {
+                            title: "Six-Word Stories",
+                            description: "Capture your experience in exactly six words",
+                            prompts: [
+                                "This feeling in six words",
+                                "My inner child says (six words)",
+                                "What I need most (six words)",
+                                "My truth today is (six words)"
+                            ]
+                        },
+                        {
+                            title: "Poetry of Parts",
+                            description: "Let each part of you write a verse",
+                            prompts: [
+                                "The protector writes the first line",
+                                "The child adds their truth",
+                                "The wise one offers perspective",
+                                "Together they create something new"
+                            ]
+                        }
+                    ]
+                },
+                movement: {
+                    title: "Movement & Dance Laboratory",
+                    icon: "💃",
+                    activities: [
+                        {
+                            title: "Emotion in Motion",
+                            description: "Let your body show what words cannot",
+                            prompts: [
+                                "How does this emotion want to move?",
+                                "Where does it live in your body?",
+                                "What gesture captures its essence?",
+                                "How does it want to be released?"
+                            ]
+                        },
+                        {
+                            title: "Parts Dance",
+                            description: "Embody different parts through movement",
+                            prompts: [
+                                "How does your inner child move?",
+                                "Show your protector's stance",
+                                "Dance the critic's pattern",
+                                "Find the creative self's flow"
+                            ]
+                        },
+                        {
+                            title: "Stillness Practice",
+                            description: "Find the power in not moving",
+                            prompts: [
+                                "What shape holds this feeling?",
+                                "Breathe into the stillness",
+                                "Notice what wants to shift",
+                                "Move only when truly called"
+                            ]
+                        }
+                    ]
+                },
+                music: {
+                    title: "Sound & Music Temple",
+                    icon: "🎵",
+                    activities: [
+                        {
+                            title: "Emotional Soundscape",
+                            description: "Create sounds that match your inner world",
+                            prompts: [
+                                "What sound does this feeling make?",
+                                "Use your voice to express without words",
+                                "Find a rhythm that matches your heartbeat",
+                                "Create a melody for your emotion"
+                            ]
+                        },
+                        {
+                            title: "Parts Playlist",
+                            description: "Curate songs for different aspects of yourself",
+                            prompts: [
+                                "What song speaks to your inner child?",
+                                "Your protector's theme song?",
+                                "Music that soothes your critic?",
+                                "The creative self's anthem?"
+                            ]
+                        },
+                        {
+                            title: "Humming Meditation",
+                            description: "Use humming to move energy and emotion",
+                            prompts: [
+                                "Start with your natural pitch",
+                                "Let the hum find its own path",
+                                "Notice where it vibrates",
+                                "Hum until something shifts"
+                            ]
+                        }
+                    ]
+                },
+                open: {
+                    title: "Open Intuitive Studio",
+                    icon: "✨",
+                    activities: [
+                        {
+                            title: "Follow the Impulse",
+                            description: "No plan, no goal - just begin",
+                            prompts: [
+                                "What wants to happen first?",
+                                "Trust your hands/body/voice",
+                                "When stuck, switch mediums",
+                                "The mess is the message"
+                            ]
+                        },
+                        {
+                            title: "Mixed Media Mandala",
+                            description: "Create a circular journey with any materials",
+                            prompts: [
+                                "Start from the center or edge?",
+                                "Include words, colors, textures",
+                                "Let it be perfectly imperfect",
+                                "What wants to be at the heart?"
+                            ]
+                        },
+                        {
+                            title: "Creative Conversation",
+                            description: "Let different art forms talk to each other",
+                            prompts: [
+                                "Draw a feeling, then dance it",
+                                "Write words, then sing them",
+                                "Make a sound, then paint it",
+                                "Let each expression inform the next"
+                            ]
+                        }
+                    ]
+                }
+            };
+            
+            const content = stationContent[station];
+            const activitiesDiv = document.getElementById('stationActivities');
+            
+            let activitiesHTML = `
+                <div class="activity-header">
+                    <div class="station-icon" style="font-size: 2rem;">${content.icon}</div>
+                    <h2>${content.title}</h2>
+                </div>
+                <div class="activity-prompts">
+            `;
+            
+            content.activities.forEach(activity => {
+                activitiesHTML += `
+                    <div class="prompt-card">
+                        <h4>${activity.title}</h4>
+                        <p>${activity.description}</p>
+                        <ul class="prompt-list">
+                            ${activity.prompts.map(prompt => `<li>${prompt}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            });
+            
+            activitiesHTML += `
+                </div>
+                <div class="creative-space">
+                    <h4>Your Creative Space</h4>
+                    <textarea class="creative-textarea" placeholder="Use this space for notes, reflections, or written expressions..."></textarea>
+                    <div style="text-align: center; margin-top: 1.5rem;">
+                        <button class="btn" onclick="showReflection()">Move to Reflection</button>
+                    </div>
+                </div>
+            `;
+            
+            activitiesDiv.innerHTML = activitiesHTML;
+            activitiesDiv.classList.add('active');
+            activitiesDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Show reflection section
+        function showReflection() {
+            document.getElementById('reflectionSection').classList.add('active');
+            document.getElementById('reflectionSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Save reflection
+        function saveReflection() {
+            const reflection = document.getElementById('reflection').value;
+            if (!reflection) {
+                alert('Please add your reflection before saving.');
+                return;
+            }
+            
+            const journey = {
+                date: new Date().toLocaleDateString(),
+                emotion: selectedEmotion,
+                part: selectedPart,
+                station: selectedStation,
+                reflection: reflection
+            };
+            
+            // In a real app, this would save to a database
+            localStorage.setItem('creativeJourney_' + Date.now(), JSON.stringify(journey));
+            
+            alert('Your creative journey has been saved! 🎨✨');
+        }
+
+        // Start new journey
+        function newJourney() {
+            if (confirm('Start a new creative journey? (Current work will be saved)')) {
+                saveReflection();
+                location.reload();
+            }
+        }
+
+        // Initialize
+        window.addEventListener('load', () => {
+            // Add subtle entrance animations
+            document.querySelectorAll('.station-card').forEach((card, index) => {
+                card.style.animation = `fadeIn 0.6s ease ${index * 0.1}s both`;
+            });
+        });
+    </script>
+</body>
+</html>
